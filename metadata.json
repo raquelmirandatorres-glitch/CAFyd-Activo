@@ -1,0 +1,5 @@
+{
+  "name": "CAFyD Activo",
+  "description": "App de movilidad activa para alumnos de CAFyD UGR. Registra tus rutas y canjea kilómetros por premios.",
+  "requestFramePermissions": ["geolocation"]
+}

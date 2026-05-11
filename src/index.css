@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-cafyd: #008F4C;
+  --color-ugr-red: #008F4C;
+  --color-ugr-gold: #008F4C;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-50 text-zinc-900 font-sans;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-zinc-200 shadow-sm rounded-2xl;
+}
+
+.btn-primary {
+  @apply bg-zinc-900 text-white px-6 py-3 rounded-xl font-medium transition-all hover:bg-zinc-800 active:scale-95 disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply bg-white text-zinc-900 border border-zinc-200 px-6 py-3 rounded-xl font-medium transition-all hover:bg-zinc-50 active:scale-95;
+}
+
+.user-location-marker {
+  @apply flex items-center justify-center;
+}
